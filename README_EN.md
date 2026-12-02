@@ -1,8 +1,10 @@
 # Synthwave Drive Theme
 
-[中文](README_CN.md) | English
+[中文](README.md) | English
 
 A synthwave/retrowave sample built on DiceFrame's v3 full theme contract: sunset gradient, perspective neon grid, chrome headings and magenta-cyan glow, with night-run copy overrides and whitelisted region reordering. Pure CSS, no external assets.
+
+> Requires DiceFrame **4.0.0** or newer (v3 full theme contract).
 
 ## Capabilities
 
